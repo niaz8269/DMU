@@ -396,4 +396,61 @@ HTML,
 HTML,
 ],
 
+// ------------------------------------------------------------------------------------------------------------
+[
+'slug' => 'csca-2027-what-international-medical-applicants-should-check',
+'title' => 'CSCA for 2027: What International Medical Applicants Should Check Before Applying to DMU',
+'excerpt' => 'The China Scholastic Competency Assessment (CSCA) is now required for many undergraduate applicants. Here is what the official FAQ says, and what to confirm for Dalian Medical University.',
+'meta_description' => 'CSCA for 2027: who must take it, subjects, fees, test months and formats, and what to confirm with Dalian Medical University before you book.',
+'meta_keywords' => 'CSCA 2027, China Scholastic Competency Assessment, CSCA MBBS, CSCA fee, CSCA test dates, CSCA Dalian Medical University',
+'featured_image' => 'images/campus13.webp',
+'content' => <<<'HTML'
+<p>If you are planning an undergraduate degree in China for 2027, you have probably seen the letters CSCA. The China Scholastic Competency Assessment is a standardised test for international students, and it is one of the most searched topics among medical applicants this season. This post summarises what the official FAQ says and tells you what to confirm with Dalian Medical University (DMU) before you spend money on a test.</p>
+
+<h2>What the CSCA is</h2>
+<p>According to the official FAQ published on the Shanghai government's English website (dated 18 December 2025), the CSCA is launched by the China Scholarship Council. It tests four subjects: Professional Chinese, Mathematics, Physics and Chemistry. Mathematics is mandatory for all programmes. Physics and Chemistry are optional, but applicants to science, engineering, agriculture or medicine programmes must take at least one of them.</p>
+
+<h2>Who has to take it</h2>
+<p>The FAQ says the test is mandatory for most applicants. From the 2026 and 2027 academic years, all international students applying to undergraduate programmes at Chinese Government Scholarship universities must take it. The test is open to anyone planning to study in China, and the FAQ says Physics and Chemistry requirements vary by university and programme. Other universities may set their own rules, so you must read the admission notice of the university you are applying to.</p>
+
+<h2>Key facts at a glance</h2>
+<table class="table">
+<thead><tr><th>Question</th><th>Official answer (FAQ of 18 December 2025)</th></tr></thead>
+<tbody>
+<tr><td>Test months</td><td>Five times a year: January, March, April, June and December</td></tr>
+<tr><td>Fee</td><td>450 yuan (about US$64) for one subject; 700 yuan for two or more subjects</td></tr>
+<tr><td>Formats</td><td>Computer-based and paper-based at authorised test centres, and home-based online testing with real-time proctoring</td></tr>
+<tr><td>Language of Mathematics, Physics, Chemistry</td><td>Chinese or English</td></tr>
+<tr><td>Question type</td><td>All multiple choice, scored on a 100-point scale</td></tr>
+<tr><td>Length</td><td>Professional Chinese 90 minutes (80 questions); each fundamental subject 60 minutes (48 questions)</td></tr>
+<tr><td>Results</td><td>Within seven working days for computer-based and home-based tests; within 14 working days for paper-based tests</td></tr>
+<tr><td>Exemption stated</td><td>Applicants to fully English-taught programmes are exempt from Professional Chinese</td></tr>
+</tbody>
+</table>
+<p>Exact dates and the full requirements are on the official CSCA website. Fees and rules can change, so always check there before you register. These figures were checked on 30 November 2026 against the FAQ above.</p>
+
+<h2>What this means for DMU applicants</h2>
+<p>Dalian Medical University's admissions portal lists senior high school results, an age range, a medical check-up, financial proof and certified school documents. The CSCA is not listed in DMU's published requirements. That is the published position, but it can change, and scholarship routes may have their own test rules. So do not book or skip a test on a guess. Ask the admissions team two questions:</p>
+<ol>
+<li>Does DMU require or accept a CSCA score for my intake and programme?</li>
+<li>If I apply for a scholarship, does the scholarship notice require it?</li>
+</ol>
+
+<h2>A safe order of steps</h2>
+<ol>
+<li>Read DMU's <a href="/blog/dmu-mbbs-entry-requirements">MBBS entry requirements</a> and the current intake notice.</li>
+<li>Email or message admissions and ask the two questions above. Keep the reply.</li>
+<li>If a test is needed, register only through the official CSCA website. Nobody can guarantee a score or sit the test for you.</li>
+<li>Meanwhile, prepare your <a href="/blog/documents-needed-for-dmu-mbbs-application">application documents</a>, because certifying school documents takes time.</li>
+</ol>
+
+<h2>Plan around the dates</h2>
+<p>DMU's autumn window runs from 1 March to 5 July, and the spring window from 1 September to 5 January (see <a href="/blog/dmu-intakes-and-application-windows-2027">intakes and windows</a>). If a test is needed, book a sitting that leaves time for results before your window closes.</p>
+
+<h2>More help</h2>
+<p>For the general picture, read our guide to the <a href="/csca-test-for-study-in-china">CSCA test for study in China</a>. You can also follow the <a href="/blog/how-to-apply-to-dalian-medical-university">five application steps</a> or <a href="/contact">contact the CAS team</a> for help with your questions to admissions.</p>
+<p><small>Source: <a href="https://english.shanghai.gov.cn/en-FAQs-StudyinShanghai/20251218/134bb78943f640519e2185ff83051f5d.html" rel="noopener" target="_blank">China Scholastic Competency Assessment: FAQs</a>, Shanghai government English website, 18 December 2025.</small></p>
+HTML,
+],
+
 ];
