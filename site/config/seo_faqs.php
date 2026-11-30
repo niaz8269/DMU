@@ -63,7 +63,6 @@ return [
     'admissions' => $pick('eligibility', 'percent', 'age', 'documents', 'intakes', 'spring_dates', 'fall_dates', 'apply', 'early', 'fee_payments', 'home_exam', 'hsk'),
     'scholarships' => $pick('csc', 'csc_amounts', 'csc_full', 'csc_who', 'csc_when', 'csc_without', 'fee_total', 'early'),
 
-    // Blog posts by slug. The blog is empty on this site, so no post has code-side FAQs (a post whose own content
-    // already has an FAQ block is never given these). Add 'slug' => $pick('key', ...) here when a post needs them.
-    'blogs' => [],
+    // Blog posts by slug: at least 5 FAQs per post, kept next to the post text in database/data/dmu-blog-faqs.php.
+    'blogs' => require dirname(__DIR__) . '/database/data/dmu-blog-faqs.php',
 ];

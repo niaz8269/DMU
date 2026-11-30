@@ -26,6 +26,8 @@ class DmuBlogPostsTest extends TestCase
             $this->assertFileExists(public_path($p['featured_image']), $p['slug']);
             $r = $this->get('/blog/' . $p['slug'])->assertOk();
             $r->assertSee('"@type":"BlogPosting"', false);
+            $this->assertGreaterThanOrEqual(5, substr_count($r->getContent(), '<details class="ds-faq">'), $p['slug'] . ' needs 5+ FAQs');
+            $this->assertGreaterThanOrEqual(5, substr_count($r->getContent(), '"@type":"Question"'), $p['slug'] . ' FAQ schema');
             $this->assertStringContainsString('https://dmu.cas.moe/blog/' . $p['slug'], $sitemap);
             foreach (['Xinjiang', 'XJMU', 'Urumqi', 'Pakistan', 'India', 'Nursing'] as $bad) {
                 $this->assertStringNotContainsString($bad, $p['content'] . $p['title'], $p['slug']);
